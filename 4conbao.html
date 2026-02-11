@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dự Án Bảo Vệ Môi Trường - Nhóm 2026</title>
+    <style>
+        :root {
+            --dark-green: #1b5e20;
+            --main-green: #2e7d32;
+            --bg-color: #f1f8e9;
+            --danger-red: #d32f2f;
+        }
+
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: var(--bg-color); color: #333; line-height: 1.7; scroll-behavior: smooth; }
+        
+        header { 
+            background: var(--dark-green); 
+            color: white; 
+            padding: 50px 20px; 
+            text-align: center;
+        }
+
+        nav { 
+            background: var(--main-green); 
+            padding: 15px; 
+            text-align: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000;
+        }
+
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: #a5d6a7; }
+
+        .container { max-width: 1100px; margin: 30px auto; padding: 0 20px; }
+
+        section { 
+            background: white; 
+            padding: 35px; 
+            border-radius: 20px; 
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+
+        h2 { color: var(--main-green); border-bottom: 3px solid #eee; padding-bottom: 10px; margin-top: 0; }
+
+        /* Bố cục nội dung ô nhiễm */
+        .pollution-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+            margin-bottom: 40px;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .pollution-row.reverse { flex-direction: row-reverse; }
+        .info { flex: 1; }
+        .visual { flex: 1.2; }
+        .info h3 { color: var(--danger-red); margin-top: 0; border-left: 5px solid var(--danger-red); padding-left: 10px; }
+        video { width: 100%; border-radius: 10px; background: #000; }
+
+        /* BỘ SƯU TẬP HÌNH ẢNH THỰC TẾ */
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .gallery-item { text-align: center; }
+        .gallery-item img { 
+            width: 100%; 
+            height: 200px; 
+            object-fit: cover; 
+            border-radius: 10px; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .gallery-item p { font-style: italic; font-size: 0.9em; margin-top: 8px; color: #555; }
+
+        /* Bảng thành viên */
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background: var(--main-green); color: white; }
+
+        footer { text-align: center; padding: 30px; background: var(--dark-green); color: white; }
+
+        @media (max-width: 850px) {
+            .pollution-row, .pollution-row.reverse { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌍 DỰ ÁN TUYÊN TRUYỀN BẢO VỆ MÔI TRƯỜNG</h1>
+    <p>Thực trạng tại Việt Nam và lời kêu gọi hành động từ Nhóm 2026</p>
+</header>
+
+<nav>
+    <a href="#thuc-trang">Thực Trạng</a>
+    <a href="#thu-vien">Thư Viện Ảnh</a>
+    <a href="#nhom">Thành Viên</a>
+</nav>
+
+<div class="container">
+    
+    <section id="thuc-trang">
+        <h2>Thực Trạng 5 Loại Ô Nhiễm Nguy Cấp</h2>
+
+        <div class="pollution-row">
+            <div class="info">
+                <h3>💨 1. Ô nhiễm không khí</h3>
+                <p>Khói bụi phương tiện và khí thải công nghiệp gây ra bụi mịn vượt ngưỡng, ảnh hưởng hô hấp.</p>
+            </div>
+            <div class="visual"><video controls><source src="khongkhi.mp4"></video></div>
+        </div>
+
+        <div class="pollution-row reverse">
+            <div class="info">
+                <h3>💧 2. Ô nhiễm nước</h3>
+                <p>Nước thải sinh hoạt và công nghiệp xả thẳng ra kênh rạch làm mất hệ sinh thái thủy sinh.</p>
+            </div>
+            <div class="visual"><video controls><source src="nuoc.mp4"></video></div>
+        </div>
+
+        <div class="pollution-row">
+            <div class="info">
+                <h3>🌱 3. Ô nhiễm đất</h3>
+                <p>Hóa chất nông nghiệp và kim loại nặng làm đất mất khả năng canh tác tự nhiên.</p>
+            </div>
+            <div class="visual"><video controls><source src="dat.mp4"></video></div>
+        </div>
+
+        <div class="pollution-row reverse">
+            <div class="info">
+                <h3>📢 4. Ô nhiễm tiếng ồn</h3>
+                <p>Tiếng ồn đô thị từ còi xe và máy móc gây stress kéo dài cho người dân.</p>
+            </div>
+            <div class="visual"><video controls><source src="tiengon.mp4"></video></div>
+        </div>
+
+        <div class="pollution-row">
+            <div class="info">
+                <h3>🗑️ 5. Ô nhiễm rác thải nhựa</h3>
+                <p>Nhựa mất hàng trăm năm để phân hủy, tàn phá đại dương và sức khỏe con người qua vi nhựa.</p>
+            </div>
+            <div class="visual"><video controls><source src="racthai.mp4"></video></div>
+        </div>
+    </section>
+
+    <section id="thu-vien">
+        <h2>Hình ảnh thực tế về ô nhiễm tại Việt Nam</h2>
+        <div class="image-gallery">
+            <div class="gallery-item">
+                <img src="image_e43a7a.jpg" alt="Ô nhiễm không khí">
+                <p>Khói bụi đô thị và khí thải nhà máy</p>
+            </div>
+            <div class="gallery-item">
+                <img src="onnuoc.jpg" alt="Ô nhiễm nước">
+                <p>Dòng kênh đen ngòm do nước thải</p>
+            </div>
+            <div class="gallery-item">
+                <img src="onrac.jpg" alt="Ô nhiễm rác thải">
+                <p>Bãi tập kết rác thải nhựa khổng lồ</p>
+            </div>
+            <div class="gallery-item">
+                <img src="ondat.jpg" alt="Ô nhiễm đất">
+                <p>khai thác của các công ty xây dựng</p>
+            </div>
+            <div class="gallery-item">
+                <img src="ontiengon.jpg" alt="Ô nhiễm tiếng ồn">
+                <p>Tiếng ồn ở khắp mọi nơi</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="nhom">
+        <h2>Thành viên thực hiện dự án</h2>
+        <table>
+            <tr><th>Họ và Tên</th><th>Nhiệm vụ</th></tr>
+            <tr><td>Trần Đình Phương</td><td>Thuyết trình viên</td></tr>
+            <tr><td>Nguyễn Thái Thùy Linh</td><td>Biên soạn nội dung</td></tr>
+            <tr><td>Lưu Đức Chí</td><td>Lập trình Website</td></tr>
+            <tr><td>Trần Tuấn Anh Tài</td><td>Kỹ thuật Multimedia</td></tr>
+        </table>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 - Nhóm Bảo Vệ Môi Trường - Hành động vì tương lai Xanh</p>
+</footer>
+
+</body>
+</html>
